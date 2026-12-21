@@ -20,3 +20,9 @@ Give [label, x, y] markers with distinct labels. Distances are Euclidean, and a 
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `affectedMarks`
+
+Distinct markers involved in spacing violations, in first conflict order.
+
+Each JSON object must use unique field names, including nested records.
